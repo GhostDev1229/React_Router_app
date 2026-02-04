@@ -1,0 +1,12 @@
+import { useParams } from "react-router-dom";
+
+const User = () => {
+  const { id } = useParams();
+  return (
+    <div className="bg-gray-600 text-white text-3xl p-4 ">
+  <h1>User ID: {id}</h1>
+  </div>
+  )
+};
+
+export default User;
